@@ -1,0 +1,6 @@
+{
+  "name": "Quick Calc Lab",
+  "description": "Interactive math operations practice lab with 3D coaching, per-fact speed scorecards, visual progress graphs, gamified leaderboard, and offline IndexedDB profile storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
