@@ -1,0 +1,9 @@
+{
+  "name": "Quick Calc Lab",
+  "short_name": "Calc Lab",
+  "description": "Offline-capable mental math practice lab with scorecards, visual progress graphs, and gamified leaderboard.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F0",
+  "theme_color": "#1D5CE5"
+}
