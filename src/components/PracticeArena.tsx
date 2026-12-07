@@ -218,9 +218,6 @@ export function PracticeArena({
           </div>
 
           <div className="flex items-center gap-3">
-            <span className="font-mono text-sm font-semibold text-slate-700 tabular-nums">
-              {(elapsedMs / 1000).toFixed(2)}s
-            </span>
             <button
               type="button"
               onClick={() => {
