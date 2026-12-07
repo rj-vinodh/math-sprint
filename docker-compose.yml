@@ -10,6 +10,22 @@ services:
     command: >
       sh -c "npm install && npm run build"
 
+  deploy:
+    image: alpine/git:latest
+    container_name: quick-calc-lab-deploy
+    working_dir: /app
+    volumes:
+      - .:/app
+    environment:
+      - GH_TOKEN=${GH_TOKEN}
+    command: >
+      sh -c "
+        apk add --no-cache nodejs npm &&
+        npm install &&
+        npm run build &&
+        npx gh-pages -d dist --repo https://$${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git --user 'GitHub Actions <actions@github.com>'
+      "
+
   dev:
     image: node:20-alpine
     container_name: quick-calc-lab-dev
